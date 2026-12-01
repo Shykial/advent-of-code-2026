@@ -1,0 +1,8 @@
+.gradle
+.idea
+.kotlin/
+build
+src/**/*.txt
+secrets
+src/benchmarks/**/*.kt
+out
