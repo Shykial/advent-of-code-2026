@@ -71,3 +71,7 @@ fun NamedDomainObjectContainerScope<BenchmarkConfiguration>.registerBenchmarkTas
         outputTimeUnit = "ms"
     }
 }
+
+dependencies {
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
+}
