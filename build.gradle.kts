@@ -29,6 +29,10 @@ kotlin {
     }
 }
 
+dependencies {
+    implementation(libs.kotlinx.coroutines)
+}
+
 downloadAocInputs {
     aocYear = 2026
     daysInAoc = 12
